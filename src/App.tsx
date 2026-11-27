@@ -409,7 +409,7 @@ export default function App() {
             rel="noopener noreferrer" 
             className="text-slate-400 hover:text-white transition inline-block font-medium underline decoration-slate-600 underline-offset-4"
           >
-            تصميم وبرمجة: mka353
+            تصميم وبرمجة: المهندس مصطفى (mka353)
           </a>
           <p className="text-slate-500">جميع الحقوق محفوظة</p>
         </footer>
