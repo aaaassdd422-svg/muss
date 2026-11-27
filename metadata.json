@@ -1,0 +1,6 @@
+{
+  "name": "الكلية التقنية الهندسية - جامعة العين العراقية",
+  "description": "الموقع الرسمي للكلية التقنية الهندسية - جامعة العين العراقية (تأسست 2021)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
